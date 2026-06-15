@@ -1,0 +1,6 @@
+{
+  "name": "Personal Finance Controller",
+  "description": "An interactive single-page personal finance controller, budget manager, saving simulator, and server-side AI financial advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
